@@ -57,6 +57,13 @@ login daniel
 password qwerty
 ```
 
+You can also specify a custom `.netrc` file location by setting the `NETRC`
+environment variable:
+
+```bash
+NETRC=/path/to/netrc pip install ...
+```
+
 More information about the `.netrc` file format can be found in the GNU [`ftp`
 man pages][netrc-docs].
 
